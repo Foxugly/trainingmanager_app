@@ -1,5 +1,5 @@
 [versions]
-agp = "9.5.2"
+agp = "9.5.3"
 android-compileSdk = "37"
 android-compileSdkMinor = "1"
 android-minSdk = "24"
@@ -17,7 +17,7 @@ composeMaterialIcons = "1.7.3"
 junit = "4.13.2"
 kotlin = "2.4.21"
 material3 = "1.13.0-rc01"
-ktor = "3.6.1"
+ktor = "3.6.2"
 kotlinxSerialization = "1.13.0"
 kotlinxDatetime = "0.8.0"
 multiplatformSettings = "1.3.0"
@@ -33,8 +33,8 @@ koin = "4.2.2"
 navigationCompose = "2.10.0"
 googleServices = "4.6.0"
 firebaseBom = "35.2.0"
-openapiGenerator = "7.27.0"
-sentry = "8.65.0"
+openapiGenerator = "7.28.0"
+sentry = "8.66.0"
 
 [libraries]
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
