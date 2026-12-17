@@ -32,7 +32,7 @@ koin = "4.2.2"
 # type-safe @Serializable route API (composable<T>/popUpTo<T>, since 2.8).
 navigationCompose = "2.10.0"
 googleServices = "4.6.0"
-firebaseBom = "35.2.0"
+firebaseBom = "35.3.0"
 openapiGenerator = "7.28.0"
 sentry = "8.67.0"
 
