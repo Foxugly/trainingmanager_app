@@ -34,7 +34,7 @@ navigationCompose = "2.10.0"
 googleServices = "4.6.0"
 firebaseBom = "35.3.0"
 openapiGenerator = "7.28.0"
-sentry = "8.67.0"
+sentry = "8.68.0"
 
 [libraries]
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
